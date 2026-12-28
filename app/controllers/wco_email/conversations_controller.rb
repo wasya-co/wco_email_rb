@@ -30,6 +30,7 @@ class WcoEmail::ConversationsController < WcoEmail::ApplicationController
   def index
     authorize! :index, WcoEmail::Conversation
     @conversations, @messages, @tag = WcoEmail::Conversation.load_conversations_messages_tag_by_params_and_profile( params, current_profile )
+    @conversations = skip_tags_for( @conversations )
   end
 
   ## merge conv1 into conv2, and delete conv1

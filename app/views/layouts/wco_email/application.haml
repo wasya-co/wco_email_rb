@@ -36,7 +36,7 @@
 
     = csrf_meta_tags
     = csp_meta_tag
-  %body{ class: [ params[:controller].gsub("wco_email/",""), "#{params[:controller].gsub("wco_email/","")}-#{params[:action]}", params[:action], "application-fullwidth" ] }
+  %body{ class: [ cookies[:theme], params[:controller].gsub("wco_email/",""), "#{params[:controller].gsub("wco_email/","")}-#{params[:action]}", params[:action], "application-fullwidth" ] }
 
     = render "/wco/main_header"
     = render "/wco_email/main_header"

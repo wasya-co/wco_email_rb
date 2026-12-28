@@ -15,6 +15,7 @@
 
   = render '/wco_email/conversations/tags_actions'
   = render '/wco/office_actions/actions'
+  .descr= render '/wco/tags/skip_form'
 
   .actions.d-flex
     .a.mr-2= button_tag 'Delete', method: :delete, class: 'delete-btn', data: { url: '/email/api/conversations' }
